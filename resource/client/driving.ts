@@ -75,6 +75,13 @@ class Driving {
     )
       return;
     this.setBelt(!this.belted);
+    if (content.settings.beltSound)
+      PlaySoundFrontend(
+        -1,
+        this.belted ? "SELECT" : "BACK",
+        "HUD_FRONTEND_DEFAULT_SOUNDSET",
+        true,
+      );
     notify(
       Locale(this.belted ? "SMALL_BELT_ON" : "SMALL_BELT_OFF"),
       "info",

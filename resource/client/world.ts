@@ -1,3 +1,4 @@
+import { cache, every, onCache } from "@aicore8/lib/client";
 import { generators, NearAreas } from "./nearAreas";
 import { content, onSettings } from "./settings";
 
@@ -105,6 +106,20 @@ function applyWorld(): void {
   SetGarbageTrucks(!content.settings.noGarbageTrucks);
   DisableIdleCamera(content.settings.noIdleCam);
   DisableVehiclePassengerIdleCamera(content.settings.noIdleCam);
+  applyDriverIdle();
+}
+
+/**
+ * The driver's idle camera has no switch, only a timer to reset (whip_core client/idle_cam.lua, LGPL-3.0): every 10 s,
+ * only while in a vehicle.
+ */
+const driverIdle = every(10_000, () => InvalidateVehicleIdleCam(), {
+  active: false,
+  name: "idleCam",
+});
+function applyDriverIdle(): void {
+  driverIdle.set(content.settings.noIdleCam && cache.vehicle !== false);
 }
 applyWorld();
 onSettings(applyWorld);
+onCache("vehicle", applyDriverIdle);

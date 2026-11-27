@@ -39,6 +39,7 @@ export const SETTINGS_CARDS: CardSpec[] = [
         max: 500,
         unit: "km/h",
       },
+      switchField("beltSound", "BELT_SOUND"),
       switchField("cruise", "CRUISE"),
       switchField("noShuffle", "NO_SHUFFLE"),
       switchField("noRadio", "NO_RADIO"),

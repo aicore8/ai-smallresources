@@ -234,5 +234,6 @@
   ],
   "noPedZones": [],
   "densityZones": true,
-  "mapBlips": true
+  "mapBlips": true,
+  "beltSound": true
 }

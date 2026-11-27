@@ -80,6 +80,8 @@ export interface Settings extends FeatureSettings {
   /** km/h above which a crash throws the driver through the windscreen, without and with the belt. */
   ejectUnbelted: number;
   ejectBelted: number;
+  /** A click when the belt goes on or off (GTA's frontend sounds, kora_hud's default). */
+  beltSound: boolean;
   cruise: boolean;
   crouch: boolean;
   noShuffle: boolean;
@@ -150,6 +152,7 @@ export function readSettings(raw: unknown): Settings {
     seatbelt: bool(v.seatbelt, true),
     ejectUnbelted: int(v.ejectUnbelted, 20, 0, 500),
     ejectBelted: int(v.ejectBelted, 160, 0, 500),
+    beltSound: bool(v.beltSound, true),
     cruise: bool(v.cruise, true),
     crouch: bool(v.crouch, true),
     noShuffle: bool(v.noShuffle, true),

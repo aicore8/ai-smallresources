@@ -12,6 +12,7 @@ export const SETTINGS_SECTIONS: Record<string, DataSpec> = {
   seatbelt: BOOL,
   ejectUnbelted: { type: "number", min: 0, max: 500, integer: true },
   ejectBelted: { type: "number", min: 0, max: 500, integer: true },
+  beltSound: { type: "bool", optional: true },
   cruise: BOOL,
   noShuffle: BOOL,
   noRadio: BOOL,
@@ -68,6 +69,7 @@ export const SETTINGS_SECTIONS: Record<string, DataSpec> = {
 
 /** Values a settings file from an older version is missing. */
 export const SETTINGS_DEFAULTS = {
+  beltSound: true,
   noRadio: false,
   fakePlate: true,
   boatRope: true,

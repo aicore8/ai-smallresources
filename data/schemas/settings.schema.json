@@ -23,6 +23,10 @@
       "minimum": 0,
       "maximum": 500
     },
+    "beltSound": {
+      "description": "Seatbelt click: A short click when the belt goes on or off.",
+      "type": "boolean"
+    },
     "cruise": {
       "description": "Cruise control: Y holds the current speed as the vehicle's top speed until pressed again.",
       "type": "boolean"

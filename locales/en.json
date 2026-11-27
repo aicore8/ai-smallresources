@@ -495,5 +495,7 @@
   "ADMIN_F_BLIP_POINT": "Place",
   "ADMIN_F_BLIP_STYLE": "Icon",
   "ADMIN_F_BLIP_SHORT_RANGE": "Only when close",
-  "ADMIN_H_BLIP_SHORT_RANGE": "On the minimap only near the place; off keeps it at the minimap's edge from anywhere."
+  "ADMIN_H_BLIP_SHORT_RANGE": "On the minimap only near the place; off keeps it at the minimap's edge from anywhere.",
+  "ADMIN_F_BELT_SOUND": "Seatbelt click",
+  "ADMIN_H_BELT_SOUND": "A short click when the belt goes on or off."
 }
