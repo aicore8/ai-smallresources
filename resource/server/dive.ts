@@ -20,6 +20,8 @@ import { content } from "./content";
 /**
  * Dive gear (qbx_divegear): the gear item puts the tank and mask on or takes them off, the fill item refills the tank.
  * Air is seconds kept per character in ai-core's metadata; the wearer's client spends it underwater and reports it.
+ * The gear item gone takes the gear off (the inventory's item count event; nothing with an inventory that reports no
+ * counts).
  */
 
 const core = resourceExport("ai-core");
@@ -117,6 +119,13 @@ onClientEvent(
       core.SetMeta(source, META, air);
   },
 );
+
+// The last gear item left the inventory (dropped, stashed, robbed): the gear comes off. A logout reports every total
+// going to 0 too (no notice for that reason: the same as the `unloaded` handler below).
+inventory.onCount((source, item, count) => {
+  if (item === ITEMS.divingGear && count === 0 && isOnline(source) && diving.get(source))
+    takeOff(source);
+});
 
 // A restart or character switch takes the gear off (the client's breathing ended with the resource).
 onCharacter({
