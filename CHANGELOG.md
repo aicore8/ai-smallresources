@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.0](https://github.com/aicore8/ai-smallresources/compare/v0.5.1...v0.6.0) (2026-11-28)
+
+
+### New Features
+
+* **dive:** the gear comes off as soon as the gear item leaves the inventory ([4ce4aa5](https://github.com/aicore8/ai-smallresources/commit/4ce4aa54ca00cc71d470838f5a89323d99a9db83))
+* seatbelt click and the driver's idle camera timer ([972cebb](https://github.com/aicore8/ai-smallresources/commit/972cebbf9b6bfd4eb8e188130ea80aa3ca821f51))
+
 ## [0.5.1](https://github.com/aicore8/ai-smallresources/compare/v0.5.0...v0.5.1) (2026-11-18)
 
 
