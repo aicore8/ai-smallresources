@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1](https://github.com/aicore8/ai-smallresources/compare/v0.6.0...v0.6.1) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([3798d1b](https://github.com/aicore8/ai-smallresources/commit/3798d1b7172328505d3b4501d5ff92e8e097eba3))
+* **rules:** match the note to the current code ([acc5a6f](https://github.com/aicore8/ai-smallresources/commit/acc5a6f90da7917aa1c404c282f280e406fbfa01))
+
 ## [0.6.0](https://github.com/aicore8/ai-smallresources/compare/v0.5.1...v0.6.0) (2026-11-28)
 
 
